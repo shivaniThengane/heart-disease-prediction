@@ -1,0 +1,26 @@
+from pydantic import BaseModel
+
+
+class HeartData(BaseModel):
+
+    Age: int
+
+    Sex: str
+
+    ChestPainType: str
+
+    RestingBP: float
+
+    Cholesterol: float
+
+    FastingBS: int
+
+    RestingECG: str
+
+    MaxHR: int
+
+    ExerciseAngina: str
+
+    Oldpeak: float
+
+    ST_Slope: str
